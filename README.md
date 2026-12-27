@@ -1,5 +1,7 @@
 # kubernetes
 
+> **Note:** old study notes, no longer updated. Some links and commands may be outdated.
+
 Kubernetes from 💩 zero to 👻 hero.
 
 ![kubernetes-architecture](./images/kubernetes-architecture.webp)
